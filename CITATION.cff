@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "litellm-log-upload: a Claude Code plugin for session-log capture to an institutional LiteLLM gateway"
+abstract: >-
+  Claude Code plugin that automatically uploads session logs to the Johns
+  Hopkins IDIES LiteLLM gateway at the end of each session, supporting usage
+  accounting and auditability for institutional AI infrastructure.
+authors:
+  - family-names: Liu
+    given-names: Chunyi
+    affiliation: Johns Hopkins University
+    orcid: "https://orcid.org/0009-0003-1034-6670"
+repository-code: "https://github.com/cliu238/litellm-log-upload"
+license: Apache-2.0
+version: 1.0.0
+date-released: 2026-09-07
